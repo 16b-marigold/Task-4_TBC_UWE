@@ -1,0 +1,38 @@
+header {
+    text-align: center;
+}
+
+hr {
+    width: 900px;
+    border-color: rgb(110, 222, 158);
+}
+
+.bdr {
+    width: 369px;
+    height: 369px;
+    border: 3px solid rgb(246, 172, 69);
+}
+
+.resized {
+    width: 100px;
+    height: 100px;
+}
+
+.alignment {
+    float: right;
+    width: 600px;
+    height: 600px;
+    margin-left: 30px;
+    margin-bottom: 30px;
+}
+
+.spacing {
+    width: 300px;
+    height: 300px;
+    display: block;
+    margin: 30px;
+}
+
+section {
+    margin-bottom: 30px;
+}
